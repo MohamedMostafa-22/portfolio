@@ -1,5 +1,7 @@
 # Mohamed Mostafa — personal portfolio
 
+**Live:** https://mohamedmostafa-22.github.io/portfolio/
+
 Static one-page site. No build step: plain HTML, CSS and a small JS file.
 
 ## Files
